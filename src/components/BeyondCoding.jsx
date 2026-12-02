@@ -15,8 +15,7 @@ const photos = [
   { src: '/i9.jpeg', alt: 'Photography 9' },
   { src: '/i10.jpeg', alt: 'Photography 10' },
   { src: '/i11.jpeg', alt: 'Photography 11' },
-
-
+  { src: '/i12.jpeg', alt: 'Photography 12' },
 ];
 
 function Lightbox({ index, onClose, onPrev, onNext }) {

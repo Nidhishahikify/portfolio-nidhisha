@@ -4,7 +4,7 @@ import { Sparkles, GraduationCap, Code2, Brain, ArrowRight } from 'lucide-react'
 
 const stats = [
   { value: '8.93', label: 'CGPA', icon: GraduationCap, color: 'purple' },
-  { value: '3+', label: 'Projects', icon: Code2, color: 'cyan' },
+  { value: '5+', label: 'Projects', icon: Code2, color: 'cyan' },
   { value: 'CSE', label: 'Student', icon: Sparkles, color: 'violet' },
   { value: 'SDET', label: 'Aspirant', icon: Brain, color: 'pink' },
 ];

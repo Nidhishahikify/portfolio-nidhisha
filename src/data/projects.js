@@ -5,6 +5,28 @@
 export const projects = [
   {
     id: 1,
+    title: "ShopSmart Playwright Java",
+    featured: true,
+    description:
+      "An end-to-end UI test automation framework for e-commerce workflows — built with Java 17, Playwright, JUnit 5, and Maven using the Page Object Model. Full CI/CD via GitHub Actions.",
+    longDescription:
+      "A production-grade SDET project targeting Sauce Demo. Covers login validation, product sorting, cart actions, checkout flows, price verification, and order confirmation. Failure screenshots saved automatically, HTML reports generated via Surefire. GitHub Actions runs the full suite on every push.",
+    tech: ["Java 17", "Playwright", "JUnit 5", "Maven", "POM", "GitHub Actions"],
+    category: "QA Automation",
+    image: null,
+    githubUrl: "https://github.com/Nidhishahikify/ecommerce-ui-automation-playwright-java",
+    liveUrl: null,
+    color: "from-rose-600 to-pink-700",
+    accentColor: "rose",
+    highlights: [
+      "Page Object Model architecture",
+      "Login, cart & checkout E2E coverage",
+      "Auto failure screenshots + HTML reports",
+      "CI/CD via GitHub Actions",
+    ],
+  },
+  {
+    id: 2,
     title: "Multimodal Depression Detection",
     featured: true,
     description:
@@ -26,7 +48,7 @@ export const projects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "Skill Connect",
     featured: false,
     description:
@@ -48,7 +70,7 @@ export const projects = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title: "SmartTrafficAI",
     featured: true,
     description:
@@ -69,7 +91,28 @@ export const projects = [
       "FastAPI backend + React frontend",
     ],
   },
-
+  {
+    id: 5,
+    title: "Dish Matcher",
+    featured: false,
+    description:
+      "A web application that matches available ingredients with recipes — tested for search accuracy, recipe data integrity, and responsive UI across devices.",
+    longDescription:
+      "Built with Node.js, Express.js, and MongoDB Atlas. Features ingredient-based recipe search, step-by-step cooking instructions, and a fast responsive UI. Validated search result accuracy, API response correctness, and cross-device UI consistency.",
+    tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB Atlas"],
+    category: "Web",
+    image: null,
+    githubUrl: "https://github.com/Nidhishahikify",
+    liveUrl: "https://dish-matcher.onrender.com/",
+    color: "from-orange-600 to-rose-700",
+    accentColor: "orange",
+    highlights: [
+      "Ingredient-based recipe search",
+      "MongoDB Atlas database",
+      "Responsive desktop & mobile UI",
+      "Deployed on Render",
+    ],
+  },
 ];
 
-export const projectCategories = ["All", "AI / ML", "Mobile", "Web"];
+export const projectCategories = ["All", "QA Automation", "AI / ML", "Mobile", "Web"];
